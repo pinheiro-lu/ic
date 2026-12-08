@@ -1,6 +1,6 @@
 # Santa 2026 — solver experiments
 
-Current milestone: **v0.3.0**, fixed-base Horner construction, choosing the best base in 2–74 per puzzle. See [benchmark and reproduction instructions](results/horner.md). The previous positional-base solver is retained.
+Current milestone: **v0.4.0**, optimized exact variable-factor Horner DP (2–46). See [benchmark and reproduction instructions](results/variable_dp.md). Earlier solvers are retained.
 
 The previous **v0.1.0** binary-powers baseline remains in Git history as `src/santa_binary_baseline.py`. Experiments that led to v0.2.0 remain available in separate branches and commits.
 
@@ -30,6 +30,8 @@ PYTHONPATH=src python3 -m unittest discover -s tests -v
 Do not enable the binary baseline's `--sample` fallback when comparing its raw algorithmic score.
 
 ## Benchmark milestones
+
+v0.4.0: 278,106 scored and 55,997 practice instructions (pure variable-factor DP); historical hybrid portfolio: 277,617 and 55,935.
 
 v0.3.0: 366,512 scored and 74,280 practice instructions (pure Horner); combined with v0.2.0: 366,487 and 74,274.
 
