@@ -10,12 +10,6 @@ Version number corrected from v0.3.0-alpha.1; solver source unchanged.
 - Extended benchmarks validated 358 distinct puzzles. Full score and runtime remain unknown. See `results/corrected_dp.md`.
 - Historical releases remain available; no stable release or Kaggle submission is claimed for this version.
 
-## v0.4.0 — historical benchmark (registered 2026-12-07)
-
-- Optimized exact variable-factor Horner DP, multipliers 2–46.
-- 278,106 scored and 55,997 practice instructions; hybrid portfolio 277,617 and 55,935.
-- Historical source restored at 69246d3f6c29; snapshot: `release/santa-2026-v0.4.0`.
-
 ## v0.3.0 — benchmark 2026-12-03 (registered retroactively)
 
 - Fixed-base Horner, bases 2–74.
