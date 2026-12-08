@@ -1,10 +1,19 @@
 # Santa 2026 — solver experiments
 
-Current milestone: **v0.2.0**, a positional-base portfolio that evaluates bases **2–74** and keeps the shortest valid program for each puzzle.
+Current development version: **v0.3.0-alpha.1**, exact variable-factor DP with global lazy memoization and branch-and-bound. The previous v0.2.0 positional-base portfolio is historical, not the active solver. The full benchmark for the alpha version remains incomplete.
 
 The previous **v0.1.0** binary-powers baseline remains in Git history as `src/santa_binary_baseline.py`. Experiments that led to v0.2.0 remain available in separate branches and commits.
 
-## Run v0.2.0
+## Run current development solver
+
+```sh
+g++ -std=c++17 -O3 src/santa2026_corrected_dp.cpp -o corrected_dp
+./corrected_dp < puzzles.txt > results.jsonl
+```
+
+See [the alpha benchmark report](results/corrected_dp.md) for the input format, parameters and partial results. By default the solver uses one pass over multipliers 46–2, no precomputed table and no logarithmic lower bound.
+
+## Run historical v0.2.0
 
 Copy the official `puzzles.csv` and `practice_puzzles.csv` into `data/`:
 
@@ -42,7 +51,7 @@ The source datasets and generated CSV submissions are deliberately **not tracked
 
 ## Versioning and experiment records
 
-- Use **SemVer-style** `0.MINOR.PATCH` milestones for solver changes; maintain experiment branches independently.
+- Use SemVer-style milestones and prerelease identifiers; develop the active solver on `master`. Retain earlier versions in Git history.
 - Commit every meaningful change, including failed experiments.
 - Record the source commit, dataset, score, and relevant parameters in `results/experiments.csv`.
 - Keep old versions and results accessible: don't rewrite previous experimental histories.
