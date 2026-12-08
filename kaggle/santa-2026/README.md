@@ -1,6 +1,6 @@
 # Santa 2026 — solver experiments
 
-Current development version: **v0.4.1**, exact variable-factor DP with global lazy memoization and branch-and-bound. The previous v0.2.0 positional-base portfolio is historical, not the active solver. The full benchmark for v0.4.1 remains incomplete. It was initially recorded as v0.3.0-alpha.1; the version number was corrected retroactively without changing the solver.
+Current development version: **v0.4.0**, exact variable-factor DP with global lazy memoization and branch-and-bound. The previous v0.2.0 positional-base portfolio is historical, not the active solver. The full benchmark for v0.4.0 remains incomplete. It was initially recorded as v0.3.0-alpha.1; the version number was corrected retroactively without changing the solver. The previously registered optimized DP milestone was withdrawn.
 
 The previous **v0.1.0** binary-powers baseline remains in Git history as `src/santa_binary_baseline.py`. Experiments that led to v0.2.0 remain available in separate branches and commits.
 
@@ -11,7 +11,7 @@ g++ -std=c++17 -O3 src/santa2026_corrected_dp.cpp -o corrected_dp
 ./corrected_dp < puzzles.txt > results.jsonl
 ```
 
-See [the v0.4.1 benchmark report](results/corrected_dp.md) for the input format, parameters and partial results. By default the solver uses one pass over multipliers 46–2, no precomputed table and no logarithmic lower bound.
+See [the v0.4.0 benchmark report](results/corrected_dp.md) for the input format, parameters and partial results. By default the solver uses one pass over multipliers 46–2, no precomputed table and no logarithmic lower bound.
 
 ## Run historical v0.2.0
 
@@ -45,9 +45,9 @@ Do not enable the binary baseline's `--sample` fallback when comparing its raw a
 | v0.1.0 | Binary powers, register recycling | 902,521 | 197,840 | 2,873 |
 | v0.2.0 | Best of positional bases 2–74 per puzzle | 397,208 | 80,511 | 745 |
 | v0.3.0 | Fixed-base Horner, best of bases 2–74 | 366,512 | 74,280 | 678 |
-| v0.4.1 | Simplified global variable-factor DP | Pending | Pending | Pending |
+| v0.4.0 | Simplified global variable-factor DP | Pending | Pending | Pending |
 
-The v0.4.1 partial benchmark completed 340 mixed puzzles in 18.029 seconds with 48,248 instructions, matching the previously benchmarked exact DP on those puzzles. The score for all 1,200 puzzles is unknown.
+The v0.4.0 partial benchmark completed 340 mixed puzzles in 18.029 seconds with 48,248 instructions, matching the previously benchmarked exact DP on those puzzles. The score for all 1,200 puzzles is unknown.
 
 The best **fixed** base in v0.2.0 is 36: 406,983 scored instructions. All reported programs were independently simulated with the provided datasets and checked for register bounds, exact division, positive intermediate values, target coverage, and program length. Kaggle remains the official final validator.
 
