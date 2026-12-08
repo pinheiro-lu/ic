@@ -1,5 +1,10 @@
 # Changelog — Santa 2026
 
+## v0.4.0 — historical benchmark (registered 2026-12-07)
+
+- Exact variable-factor Horner DP (2–46), dense precomputation, iterative deepening and magnitude pruning.
+- 278,106 scored and 55,997 practice instructions; full local benchmark. See `results/variable_dp.md`.
+
 ## v0.3.0 — benchmark 2026-12-03 (registered retroactively)
 
 - Fixed-base Horner, best of bases 2–74 per puzzle.
