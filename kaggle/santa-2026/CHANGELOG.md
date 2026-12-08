@@ -1,5 +1,13 @@
 # Changelog — Santa 2026
 
+## v0.3.0-alpha.1 — 2026-12-07
+
+- Active solver: variable-factor DP (2–46), a single descending multiplier pass, global lazy memoization, and best-cost pruning only.
+- Removed dense precomputation and magnitude lower bounds.
+- 340/1,200 puzzles completed in 18.029 s before timeout, with 48,248 instructions, matching the optimized exact DP on the same subset.
+- Extended benchmarks validated 358 distinct puzzles. Full score and runtime remain unknown. See `results/corrected_dp.md`.
+- Historical releases remain available; no stable release or Kaggle submission is claimed for this version.
+
 ## v0.2.0 — 2026-11-27
 
 - Added validated positional-base solvers for bases 2–74.
