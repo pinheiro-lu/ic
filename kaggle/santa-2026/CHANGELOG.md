@@ -1,5 +1,10 @@
 # Changelog — Santa 2026
 
+## v0.3.0 — benchmark 2026-12-03 (registered retroactively)
+
+- Fixed-base Horner, best of bases 2–74 per puzzle.
+- 366,512 scored and 74,280 practice instructions; full local benchmark. See `results/horner.md`.
+
 ## v0.2.0 — 2026-11-27
 
 - Added validated positional-base solvers for bases 2–74.
