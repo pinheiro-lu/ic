@@ -1,8 +1,8 @@
 # Changelog — Santa 2026
 
-## v0.4.1 — 2026-12-07
+## v0.4.0 — 2026-12-07
 
-Version number corrected from v0.3.0-alpha.1; solver source unchanged.
+Version number corrected from v0.3.0-alpha.1 (temporarily v0.4.1); solver source unchanged. The earlier optimized DP milestone was withdrawn.
 
 - Active solver: variable-factor DP (2–46), a single descending multiplier pass, global lazy memoization, and best-cost pruning only.
 - Removed dense precomputation and magnitude lower bounds.
