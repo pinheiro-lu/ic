@@ -1,7 +1,8 @@
-# v0.3.0-alpha.1 — simplified global variable-factor DP
+# v0.4.1 — simplified global variable-factor DP
 
 Source commit: 6a8bdf32cbb3a6fd2e7cd75b5298abc277544eca.
 Date: 2026-12-07.
+Originally registered as v0.3.0-alpha.1; renumbered to v0.4.1 without source changes.
 
 The active development solver uses multipliers 2–46, one descending pass, global lazy memoization, a fixed-base-46 initial upper bound, and pruning by remaining instruction budget. There is no dense precomputation and no logarithmic lower bound. Exact costs and failed-budget lower bounds are cached separately. Define TWO_PASS only to reproduce the comparative experiment.
 
