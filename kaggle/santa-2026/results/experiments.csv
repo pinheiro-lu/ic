@@ -5,4 +5,4 @@ v0.2.0,4d3e29ed8e71,scored,1000,397208,745,1000,"Portfolio of positional bases 2
 v0.2.0,4d3e29ed8e71,practice,200,80511,742,200,"Portfolio of positional bases 2-74; min instructions per puzzle; independently validated"
 v0.3.0,d095117af03e,scored,1000,366512,678,1000,"Pure fixed-base Horner portfolio; bases 2-74"
 v0.3.0,d095117af03e,practice,200,74280,676,200,"Pure fixed-base Horner portfolio; bases 2-74"
-v0.4.1,6a8bdf32cbb3,mixed_partial,340,48248,342,340,"Formerly v0.3.0-alpha.1; global cache; ascending maximum target; single pass; timeout at 18.029s; matches optimized DP on same subset"
+v0.4.0,6a8bdf32cbb3,mixed_partial,340,48248,342,340,"Formerly v0.3.0-alpha.1; global cache; ascending maximum target; single pass; timeout at 18.029s; matches optimized DP on same subset"
